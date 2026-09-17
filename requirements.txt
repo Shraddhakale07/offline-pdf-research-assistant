@@ -1,0 +1,14 @@
+streamlit
+pypdf
+langchain
+langchain-community
+langchain-chroma
+langchain-text-splitters
+langchain-huggingface
+langchain-ollama
+chromadb
+sentence-transformers
+ollama
+python-docx
+python-pptx
+openpyxl
