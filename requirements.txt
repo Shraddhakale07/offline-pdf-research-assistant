@@ -1,14 +1,19 @@
-streamlit
+streamlit>=1.43
 pypdf
+pymupdf
+pillow
+pytesseract
 langchain
 langchain-community
-langchain-chroma
+langchain-chroma==0.2.2
 langchain-text-splitters
-langchain-huggingface
 langchain-ollama
 chromadb
-sentence-transformers
 ollama
 python-docx
 python-pptx
 openpyxl
+xlrd
+striprtf
+pywin32; sys_platform == "win32"
+langchain-chroma==0.2.2
