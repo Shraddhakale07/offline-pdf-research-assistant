@@ -8,7 +8,7 @@ langchain-community
 langchain-chroma==0.2.2
 langchain-text-splitters
 langchain-ollama
-chromadb
+chromadb==0.5.23
 ollama
 python-docx
 python-pptx
@@ -16,4 +16,3 @@ openpyxl
 xlrd
 striprtf
 pywin32; sys_platform == "win32"
-langchain-chroma==0.2.2

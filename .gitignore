@@ -9,3 +9,7 @@ chroma_db/
 *.gguf
 *.zip
 .vscode/
+*.db
+data/pdfs/
+all_code.txt
+structure.txt
